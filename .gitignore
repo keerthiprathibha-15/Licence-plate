@@ -1,0 +1,15 @@
+
+__pycache__/
+*.pyc
+
+node_modules/
+
+.env
+pythonClient/.env
+
+*.png
+pythonClient/images/
+pythonClient/test_images/
+
+.vscode/
+.DS_Store
